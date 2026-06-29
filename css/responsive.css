@@ -1,0 +1,145 @@
+@media (max-width: 1180px) {
+  .module-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .periodic-grid {
+    grid-template-columns: repeat(6, minmax(62px, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --sidebar: 0px;
+    --topbar: auto;
+  }
+
+  .app-shell {
+    display: block;
+  }
+
+  .sidebar {
+    position: static;
+    height: auto;
+    padding: 12px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .brand {
+    padding-bottom: 10px;
+  }
+
+  .nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .nav-link {
+    justify-content: center;
+    padding: 10px 8px;
+  }
+
+  .nav-link span {
+    display: none;
+  }
+
+  .sidebar-profile {
+    display: none;
+  }
+
+  .topbar {
+    position: static;
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .top-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .view {
+    width: min(100% - 28px, 1180px);
+    padding-top: 18px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .lesson-grid,
+  .tool-grid,
+  .achievement-grid,
+  .result-grid,
+  .calculator {
+    grid-template-columns: 1fr;
+  }
+
+  .drag-area {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-main {
+    padding: 22px;
+  }
+
+  .module-grid,
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .topbar {
+    display: grid;
+    gap: 12px;
+  }
+
+  .top-actions {
+    justify-content: flex-start;
+  }
+
+  .hero-actions .btn,
+  .action-row .btn,
+  .input-line {
+    width: 100%;
+  }
+
+  .input-line {
+    display: grid;
+  }
+
+  .periodic-grid {
+    grid-template-columns: repeat(3, minmax(72px, 1fr));
+  }
+
+  .calc-buttons {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+/* Mantém a tabela periódica real com 18 colunas e rolagem horizontal. */
+@media (max-width: 1180px) {
+  .periodic-grid {
+    grid-template-columns: repeat(18, minmax(54px, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .periodic-grid {
+    grid-template-columns: repeat(18, minmax(48px, 1fr));
+  }
+}
